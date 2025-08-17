@@ -1,0 +1,10 @@
+1/run : pip install -r requirements.txt
+
+2/Run frontend : 
+cd employee-turnover
+ng serve
+
+3/ Run Backend (in a new vs terminal): 
+cd employee-turnover/hrproject
+python manage.py runserver
+

@@ -1,0 +1,16 @@
+1. Make sure MySQL is running.
+
+2. Open Terminal/Command Prompt in the same folder as hrdb_backup.sql.
+
+3. Run:
+mysql -u root -p
+
+4. In MySQL, run:
+CREATE DATABASE hrdb;
+CREATE USER 'hruser'@'localhost' IDENTIFIED BY 'hrpassword';
+GRANT ALL PRIVILEGES ON hrdb.* TO 'hruser'@'localhost';
+FLUSH PRIVILEGES;
+EXIT;
+
+5. Back in Terminal/Command Prompt, run:
+mysql -u hruser -p hrdb < hrdb_backup.sql

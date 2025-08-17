@@ -1,0 +1,22 @@
+# Create & activate virtual env
+python -m venv venv
+source venv/bin/activate  # Mac/Linux
+venv\Scripts\activate     # Windows
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Import database
+mysql -u root -p
+CREATE DATABASE hrdb;
+CREATE USER 'hruser'@'localhost' IDENTIFIED BY 'hrpassword';
+GRANT ALL PRIVILEGES ON hrdb.* TO 'hruser'@'localhost';
+EXIT;
+
+mysql -u hruser -p hrdb < hrdb_backup.sql
+
+# Run migrations
+python manage.py migrate
+
+# Start server
+python manage.py runserver

@@ -1,0 +1,21 @@
+-----Login information-----
+
+Managers Login :
+ 
+manager_dsi
+manager_cs
+manager_hr
+manager_prodops
+manager_rd
+
+Password for managers : Pass1234
+
+
+HR Login : 
+oumaimaRH
+Password for HR : ouma1234
+
+DJANGO ADMIN*  : 
+Username : Oumaima
+Password : ouma1234
+*go to : http://localhost:8000/admin/
